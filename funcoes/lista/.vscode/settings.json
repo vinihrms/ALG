@@ -1,0 +1,9 @@
+{
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "complex.h": "c",
+        "complex": "c",
+        "stdio.h": "c",
+        "complexo.h": "c"
+    }
+}

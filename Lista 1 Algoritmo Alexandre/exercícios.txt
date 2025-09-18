@@ -1,0 +1,30 @@
+
+1)Soma de Dois Números
+Crie um algoritmo que leia dois números inteiros e exiba a soma deles.
+
+2)Média Aritmética
+Leia três notas de um aluno, calcule a média aritmética e mostre o resultado.
+
+3)Conversor de Temperatura
+Leia uma temperatura em graus Celsius e converta para Fahrenheit (F = C * 9/5 + 32).
+
+4)Cálculo de Área do Retângulo
+Leia a base e a altura de um retângulo, calcule e exiba sua área (área = base * altura).
+
+5)Troca de Valores
+Leia dois valores (A e B), troque seus valores entre si (ex.: A passa a ter o valor de B e vice-versa) e mostre os novos valores.
+
+6)Cálculo de Idade
+Leia o ano de nascimento de uma pessoa e o ano atual, depois calcule e exiba sua idade.
+
+7)Salário Líquido
+Leia o salário bruto de um funcionário, calcule um desconto de 10% e exiba o salário líquido.
+
+8)Conversor de Moeda
+Leia um valor em reais(R$) depois converta o valor para dólares($).
+
+9)Cálculo de IMC
+Leia o peso (em kg) e a altura (em metros) de uma pessoa, calcule o IMC (IMC = peso / altura²) e exiba o resultado.
+
+10)Tempo de Viagem
+Leia a distância (em km) e a velocidade média (em km/h) de uma viagem, calcule e mostre o tempo estimado da viagem em horas
